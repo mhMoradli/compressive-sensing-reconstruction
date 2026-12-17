@@ -2,7 +2,9 @@ clc
 clear
 close
 
-load('ECGData.mat');
+project_root = fileparts(fileparts(mfilename('fullpath')));
+data_path = fullfile(project_root, 'data', 'ECGData.mat');
+load(data_path);
 N = 255; 
 t = 100; 
 ratios = [0.3, 0.5, 0.7]; 
