@@ -1,0 +1,13 @@
+Sparsity Justification:
+Method one: Energy compaction ratio:
+    To capture 0.99 of the signal energy, we need 125 out of 255 coefficients.
+    Sparsity Ratio: 49.02%
+Method Two: Truncation error:
+    To keep MSE below 1.000000e-05, we need 207 out of 255 coefficients.
+    Sparsity Ratio: 81.18%
+
+Ratio 0.3 (M=77 of 255): MSE = 2.589529e-02, SNR = -0.13 dB
+
+Ratio 0.5 (M=128 of 255): MSE = 2.820890e-02, SNR = -0.50 dB
+
+Ratio 0.7 (M=179 of 255): MSE = 7.593507e-03, SNR = 5.20 dB
