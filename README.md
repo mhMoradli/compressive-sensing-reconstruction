@@ -41,9 +41,14 @@ docs/      the full report (English)
 
 Open `src/` in MATLAB and run `compressive_sensing_omp`. The parameters sit at the top of the script: signal length `N`, iteration limit `t`, the vector of compression ratios, and the thresholds for the two sparsity measures. The Bernoulli matrix is random, so the exact numbers change a little from run to run; the ones above are from the run in the report.
 
-## Report
+## Reports
 
-`docs/` has the written report, translated into English from the Persian version I submitted. It covers the signal model, the DCT and the two sparsity measures, the OMP derivation, the line-by-line code walkthrough and the results.
+The project report is available in both English and Persian:
+
+- [English Report](docs/report_en.pdf)
+- [Persian Report](docs/report_fa.pdf)
+
+The reports cover the signal model, the DCT and the two sparsity measures, the OMP derivation, the code walkthrough and the results.
 
 ## References
 
